@@ -1,22 +1,2 @@
-automated-pr-reviewer-bot/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-│
-├── docs/
-│   ├── workflow.md
-│   └── setup-guide.md
-│
-├── prompts/
-│   └── code-review-prompt.md
-│
-├── screenshots/
-│   └── README.md
-│
-└── examples/
-    └── sample-review.md
 
-
-
-
+An AI-powered GitHub automation bot that reviews new pull requests, analyzes code changes, and posts automated review feedback using Zapier and AI.
